@@ -1,1 +1,1 @@
-ГГГ, 2024
+<p style="text-align: center;">GGG, 2024</p>
